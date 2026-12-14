@@ -1,0 +1,61 @@
+id,utterance_ur,utterance_en,gesture,expression,source,checked_by_native_speaker
+u001,السلام علیکم! آپ کیسے ہیں؟,Peace be upon you! How are you?,open_palm,happy,synthetic-G5,no
+u002,خدا حافظ، پھر ملیں گے۔,"Goodbye, see you again.",open_palm,happy,synthetic-G5,no
+u003,رکیے! ابھی آگے مت جائیے۔,Stop! Don't go ahead yet.,open_palm,neutral,synthetic-G5,no
+u004,خوش آمدید، اندر تشریف لائیے۔,"Welcome, please come in.",open_palm,happy,synthetic-G5,no
+u005,ایک منٹ رکیں، میں ابھی آتا ہوں۔,"Wait a minute, I'm coming.",open_palm,neutral,synthetic-G5,no
+u006,ہیلو! آج کا دن کیسا گزرا؟,Hello! How was your day?,open_palm,happy,synthetic-G5,no
+u007,بہت خوب! آپ نے کمال کر دیا۔,Very good! You did amazing.,thumbs_up,happy,synthetic-G5,no
+u008,ٹھیک ہے، مجھے منظور ہے۔,"Okay, I agree.",thumbs_up,neutral,synthetic-G5,no
+u009,شاباش! اسی طرح محنت کرتے رہو۔,Well done! Keep working hard like this.,thumbs_up,happy,synthetic-G5,no
+u010,زبردست، آپ کا جواب بالکل درست ہے۔,"Great, your answer is exactly right.",thumbs_up,happy,synthetic-G5,no
+u011,سب کچھ ٹھیک چل رہا ہے، فکر نہ کریں۔,"Everything is going fine, don't worry.",thumbs_up,neutral,synthetic-G5,no
+u012,یہ اچھا خیال ہے، ایسا ہی کرتے ہیں۔,"That's a good idea, let's do that.",thumbs_up,happy,synthetic-G5,no
+u013,یہ بالکل اچھا نہیں ہوا۔,That did not go well at all.,thumbs_down,sad,synthetic-G5,no
+u014,مجھے یہ فلم بالکل پسند نہیں آئی۔,I did not like this film at all.,thumbs_down,angry,synthetic-G5,no
+u015,نہیں، یہ جواب غلط ہے۔,"No, this answer is wrong.",thumbs_down,neutral,synthetic-G5,no
+u016,کھانا بہت بے مزہ تھا۔,The food was very tasteless.,thumbs_down,sad,synthetic-G5,no
+u017,یہ منصوبہ کامیاب نہیں ہو گا۔,This plan will not succeed.,thumbs_down,neutral,synthetic-G5,no
+u018,افسوس، ہم میچ ہار گئے۔,"Sadly, we lost the match.",thumbs_down,sad,synthetic-G5,no
+u019,دروازہ وہاں ہے، بائیں طرف۔,"The door is there, on the left.",point,neutral,synthetic-G5,no
+u020,وہ دیکھو، آسمان پر پرندے!,"Look there, birds in the sky!",point,surprised,synthetic-G5,no
+u021,آپ کی کتاب اس میز پر رکھی ہے۔,Your book is on that table.,point,neutral,synthetic-G5,no
+u022,اگلی باری تمہاری ہے۔,The next turn is yours.,point,happy,synthetic-G5,no
+u023,سیدھا جا کر دائیں مڑ جائیں۔,Go straight and turn right.,point,neutral,synthetic-G5,no
+u024,اس طرف چلیں، راستہ وہیں سے ہے۔,"Go this way, the path is from there.",point,neutral,synthetic-G5,no
+u025,ہم جیت گئے! پاکستان زندہ باد!,We won! Long live Pakistan!,victory,happy,synthetic-G5,no
+u026,امتحان میں پہلی پوزیشن آئی ہے!,I came first in the exam!,victory,happy,synthetic-G5,no
+u027,امن اور محبت سب کے لیے۔,Peace and love for everyone.,victory,happy,synthetic-G5,no
+u028,آج تصویر کھنچواتے ہیں، مسکرائیں!,"Let's take a photo today, smile!",victory,happy,synthetic-G5,no
+u029,کام مکمل ہو گیا، ہم کامیاب ہوئے۔,"The work is done, we succeeded.",victory,happy,synthetic-G5,no
+u030,ہمت رکھو، ہم یہ کر سکتے ہیں!,"Have courage, we can do this!",fist,happy,synthetic-G5,no
+u031,ہم سب ایک ساتھ ہیں۔,We are all together.,fist,neutral,synthetic-G5,no
+u032,میں ہار نہیں مانوں گا!,I will not give up!,fist,angry,synthetic-G5,no
+u033,چلو، پوری طاقت سے کوشش کرو!,"Come on, try with full strength!",fist,happy,synthetic-G5,no
+u034,یہ ناانصافی ہے، میں اس کے خلاف ہوں!,"This is unfair, I am against it!",fist,angry,synthetic-G5,no
+u035,یہ گانا زبردست ہے!,This song is awesome!,rock,happy,synthetic-G5,no
+u036,کنسرٹ میں بہت مزہ آیا!,The concert was a lot of fun!,rock,happy,synthetic-G5,no
+u037,آج کی پارٹی دھماکے دار ہو گی!,Today's party will be a blast!,rock,happy,synthetic-G5,no
+u038,گٹار بجاؤ، زور سے!,"Play the guitar, loudly!",rock,happy,synthetic-G5,no
+u039,پکڑے گئے!,Gotcha!,finger_gun,happy,synthetic-G5,no
+u040,تم ہی ہو جو یہ کام کرو گے!,You're the one who will do this job!,finger_gun,happy,synthetic-G5,no
+u041,اچھا مذاق تھا، دوست!,"Good joke, friend!",finger_gun,happy,synthetic-G5,no
+u042,یہ اگلا سوال تمہارے لیے ہے!,This next question is for you!,finger_gun,happy,synthetic-G5,no
+u043,مجھے آج بہت خوشی ہوئی۔,I am very happy today.,thumbs_up,happy,synthetic-G5,no
+u044,مجھے بہت افسوس ہے، میرا دل ٹوٹ گیا۔,"I am very sorry, my heart is broken.",none,sad,synthetic-G5,no
+u045,میرا دوست شہر چھوڑ کر چلا گیا۔,My friend left the city.,none,sad,synthetic-G5,no
+u046,آج کا دن بہت برا گزرا۔,Today was a very bad day.,none,sad,synthetic-G5,no
+u047,تم نے پھر دیر کر دی! یہ ٹھیک نہیں۔,You are late again! This is not okay.,point,angry,synthetic-G5,no
+u048,میری بات کیوں نہیں سنتے؟,Why don't you listen to me?,none,angry,synthetic-G5,no
+u049,بس کرو، اب بہت ہو گیا!,"Enough, that's too much now!",open_palm,angry,synthetic-G5,no
+u050,واقعی؟ مجھے یقین نہیں آ رہا!,Really? I can't believe it!,none,surprised,synthetic-G5,no
+u051,اوہ! یہ تو میں نے سوچا بھی نہیں تھا۔,Oh! I never even thought of this.,none,surprised,synthetic-G5,no
+u052,کیا! تم یہاں کیسے پہنچے؟,What! How did you get here?,none,surprised,synthetic-G5,no
+u053,میٹنگ تین بجے شروع ہو گی۔,The meeting will start at three o'clock.,none,neutral,synthetic-G5,no
+u054,آج موسم ابر آلود ہے۔,The weather is cloudy today.,none,neutral,synthetic-G5,no
+u055,یہ کتاب ایک سو صفحات کی ہے۔,This book has one hundred pages.,none,neutral,synthetic-G5,no
+u056,مجھے سمجھ نہیں آیا، دوبارہ بتائیں؟,"I didn't understand, can you say it again?",none,confused,synthetic-G5,no
+u057,یہ راستہ کہاں جاتا ہے؟ میں الجھ گیا ہوں۔,Where does this road go? I am confused.,none,confused,synthetic-G5,no
+u058,پتا نہیں، شاید ہاں شاید نہیں۔,"I don't know, maybe yes maybe no.",none,confused,synthetic-G5,no
+u059,یہ سوال کچھ عجیب سا ہے۔,This question is a bit strange.,none,confused,synthetic-G5,no
+u060,کیا آپ کا مطلب کل تھا یا پرسوں؟,Did you mean tomorrow or the day after?,none,confused,synthetic-G5,no

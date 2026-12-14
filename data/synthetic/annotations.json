@@ -1,0 +1,1892 @@
+[
+ {
+  "image_id": "gesture_fist_0",
+  "kind": "gesture",
+  "file": "images/gesture_fist_0.png",
+  "gesture": "fist",
+  "attrs": {
+   "skin": 0,
+   "hand": "right",
+   "tilt": 6.7,
+   "scale": 0.86,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_fist_1",
+  "kind": "gesture",
+  "file": "images/gesture_fist_1.png",
+  "gesture": "fist",
+  "attrs": {
+   "skin": 1,
+   "hand": "left",
+   "tilt": 8.1,
+   "scale": 0.86,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_fist_2",
+  "kind": "gesture",
+  "file": "images/gesture_fist_2.png",
+  "gesture": "fist",
+  "attrs": {
+   "skin": 2,
+   "hand": "left",
+   "tilt": -5.0,
+   "scale": 0.99,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_fist_3",
+  "kind": "gesture",
+  "file": "images/gesture_fist_3.png",
+  "gesture": "fist",
+  "attrs": {
+   "skin": 3,
+   "hand": "right",
+   "tilt": -11.7,
+   "scale": 0.93,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_fist_4",
+  "kind": "gesture",
+  "file": "images/gesture_fist_4.png",
+  "gesture": "fist",
+  "attrs": {
+   "skin": 4,
+   "hand": "right",
+   "tilt": -2.3,
+   "scale": 0.94,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_fist_5",
+  "kind": "gesture",
+  "file": "images/gesture_fist_5.png",
+  "gesture": "fist",
+  "attrs": {
+   "skin": 5,
+   "hand": "right",
+   "tilt": -9.2,
+   "scale": 0.97,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "gesture_open_palm_0",
+  "kind": "gesture",
+  "file": "images/gesture_open_palm_0.png",
+  "gesture": "open_palm",
+  "attrs": {
+   "skin": 0,
+   "hand": "left",
+   "tilt": -0.0,
+   "scale": 0.96,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_open_palm_1",
+  "kind": "gesture",
+  "file": "images/gesture_open_palm_1.png",
+  "gesture": "open_palm",
+  "attrs": {
+   "skin": 1,
+   "hand": "right",
+   "tilt": 5.7,
+   "scale": 0.98,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_open_palm_2",
+  "kind": "gesture",
+  "file": "images/gesture_open_palm_2.png",
+  "gesture": "open_palm",
+  "attrs": {
+   "skin": 2,
+   "hand": "right",
+   "tilt": -6.0,
+   "scale": 1.0,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_open_palm_3",
+  "kind": "gesture",
+  "file": "images/gesture_open_palm_3.png",
+  "gesture": "open_palm",
+  "attrs": {
+   "skin": 3,
+   "hand": "left",
+   "tilt": 11.3,
+   "scale": 0.86,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_open_palm_4",
+  "kind": "gesture",
+  "file": "images/gesture_open_palm_4.png",
+  "gesture": "open_palm",
+  "attrs": {
+   "skin": 4,
+   "hand": "left",
+   "tilt": -9.9,
+   "scale": 0.88,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_open_palm_5",
+  "kind": "gesture",
+  "file": "images/gesture_open_palm_5.png",
+  "gesture": "open_palm",
+  "attrs": {
+   "skin": 5,
+   "hand": "right",
+   "tilt": 14.7,
+   "scale": 0.96,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_point_0",
+  "kind": "gesture",
+  "file": "images/gesture_point_0.png",
+  "gesture": "point",
+  "attrs": {
+   "skin": 0,
+   "hand": "right",
+   "tilt": 8.1,
+   "scale": 0.93,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_point_1",
+  "kind": "gesture",
+  "file": "images/gesture_point_1.png",
+  "gesture": "point",
+  "attrs": {
+   "skin": 1,
+   "hand": "left",
+   "tilt": -5.2,
+   "scale": 0.86,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_point_2",
+  "kind": "gesture",
+  "file": "images/gesture_point_2.png",
+  "gesture": "point",
+  "attrs": {
+   "skin": 2,
+   "hand": "left",
+   "tilt": -4.1,
+   "scale": 1.0,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "gesture_point_3",
+  "kind": "gesture",
+  "file": "images/gesture_point_3.png",
+  "gesture": "point",
+  "attrs": {
+   "skin": 3,
+   "hand": "left",
+   "tilt": -3.7,
+   "scale": 0.86,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_point_4",
+  "kind": "gesture",
+  "file": "images/gesture_point_4.png",
+  "gesture": "point",
+  "attrs": {
+   "skin": 4,
+   "hand": "right",
+   "tilt": -3.2,
+   "scale": 0.99,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_point_5",
+  "kind": "gesture",
+  "file": "images/gesture_point_5.png",
+  "gesture": "point",
+  "attrs": {
+   "skin": 5,
+   "hand": "left",
+   "tilt": 2.5,
+   "scale": 0.86,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_victory_0",
+  "kind": "gesture",
+  "file": "images/gesture_victory_0.png",
+  "gesture": "victory",
+  "attrs": {
+   "skin": 0,
+   "hand": "left",
+   "tilt": -3.8,
+   "scale": 0.91,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "gesture_victory_1",
+  "kind": "gesture",
+  "file": "images/gesture_victory_1.png",
+  "gesture": "victory",
+  "attrs": {
+   "skin": 1,
+   "hand": "right",
+   "tilt": 3.3,
+   "scale": 0.87,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_victory_2",
+  "kind": "gesture",
+  "file": "images/gesture_victory_2.png",
+  "gesture": "victory",
+  "attrs": {
+   "skin": 2,
+   "hand": "left",
+   "tilt": 6.2,
+   "scale": 0.94,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_victory_3",
+  "kind": "gesture",
+  "file": "images/gesture_victory_3.png",
+  "gesture": "victory",
+  "attrs": {
+   "skin": 3,
+   "hand": "right",
+   "tilt": -6.8,
+   "scale": 0.92,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_victory_4",
+  "kind": "gesture",
+  "file": "images/gesture_victory_4.png",
+  "gesture": "victory",
+  "attrs": {
+   "skin": 4,
+   "hand": "right",
+   "tilt": -7.2,
+   "scale": 0.89,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_victory_5",
+  "kind": "gesture",
+  "file": "images/gesture_victory_5.png",
+  "gesture": "victory",
+  "attrs": {
+   "skin": 5,
+   "hand": "left",
+   "tilt": -9.5,
+   "scale": 0.87,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_rock_0",
+  "kind": "gesture",
+  "file": "images/gesture_rock_0.png",
+  "gesture": "rock",
+  "attrs": {
+   "skin": 0,
+   "hand": "left",
+   "tilt": 13.4,
+   "scale": 0.96,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_rock_1",
+  "kind": "gesture",
+  "file": "images/gesture_rock_1.png",
+  "gesture": "rock",
+  "attrs": {
+   "skin": 1,
+   "hand": "left",
+   "tilt": 7.9,
+   "scale": 0.96,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_rock_2",
+  "kind": "gesture",
+  "file": "images/gesture_rock_2.png",
+  "gesture": "rock",
+  "attrs": {
+   "skin": 2,
+   "hand": "right",
+   "tilt": -2.5,
+   "scale": 0.95,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "gesture_rock_3",
+  "kind": "gesture",
+  "file": "images/gesture_rock_3.png",
+  "gesture": "rock",
+  "attrs": {
+   "skin": 3,
+   "hand": "right",
+   "tilt": -14.3,
+   "scale": 0.85,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_rock_4",
+  "kind": "gesture",
+  "file": "images/gesture_rock_4.png",
+  "gesture": "rock",
+  "attrs": {
+   "skin": 4,
+   "hand": "right",
+   "tilt": 11.7,
+   "scale": 0.96,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "gesture_rock_5",
+  "kind": "gesture",
+  "file": "images/gesture_rock_5.png",
+  "gesture": "rock",
+  "attrs": {
+   "skin": 5,
+   "hand": "right",
+   "tilt": -10.4,
+   "scale": 0.95,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_finger_gun_0",
+  "kind": "gesture",
+  "file": "images/gesture_finger_gun_0.png",
+  "gesture": "finger_gun",
+  "attrs": {
+   "skin": 0,
+   "hand": "left",
+   "tilt": 5.9,
+   "scale": 0.94,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_finger_gun_1",
+  "kind": "gesture",
+  "file": "images/gesture_finger_gun_1.png",
+  "gesture": "finger_gun",
+  "attrs": {
+   "skin": 1,
+   "hand": "right",
+   "tilt": -14.8,
+   "scale": 0.96,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_finger_gun_2",
+  "kind": "gesture",
+  "file": "images/gesture_finger_gun_2.png",
+  "gesture": "finger_gun",
+  "attrs": {
+   "skin": 2,
+   "hand": "left",
+   "tilt": 1.5,
+   "scale": 0.91,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_finger_gun_3",
+  "kind": "gesture",
+  "file": "images/gesture_finger_gun_3.png",
+  "gesture": "finger_gun",
+  "attrs": {
+   "skin": 3,
+   "hand": "left",
+   "tilt": -9.7,
+   "scale": 0.86,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "gesture_finger_gun_4",
+  "kind": "gesture",
+  "file": "images/gesture_finger_gun_4.png",
+  "gesture": "finger_gun",
+  "attrs": {
+   "skin": 4,
+   "hand": "right",
+   "tilt": -11.6,
+   "scale": 0.88,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "gesture_finger_gun_5",
+  "kind": "gesture",
+  "file": "images/gesture_finger_gun_5.png",
+  "gesture": "finger_gun",
+  "attrs": {
+   "skin": 5,
+   "hand": "right",
+   "tilt": -14.6,
+   "scale": 0.94,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_thumbs_up_0",
+  "kind": "gesture",
+  "file": "images/gesture_thumbs_up_0.png",
+  "gesture": "thumbs_up",
+  "attrs": {
+   "skin": 0,
+   "hand": "left",
+   "tilt": -2.5,
+   "scale": 0.97,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "gesture_thumbs_up_1",
+  "kind": "gesture",
+  "file": "images/gesture_thumbs_up_1.png",
+  "gesture": "thumbs_up",
+  "attrs": {
+   "skin": 1,
+   "hand": "right",
+   "tilt": 13.3,
+   "scale": 0.93,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_thumbs_up_2",
+  "kind": "gesture",
+  "file": "images/gesture_thumbs_up_2.png",
+  "gesture": "thumbs_up",
+  "attrs": {
+   "skin": 2,
+   "hand": "right",
+   "tilt": 6.1,
+   "scale": 0.86,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_thumbs_up_3",
+  "kind": "gesture",
+  "file": "images/gesture_thumbs_up_3.png",
+  "gesture": "thumbs_up",
+  "attrs": {
+   "skin": 3,
+   "hand": "left",
+   "tilt": 0.2,
+   "scale": 0.98,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "gesture_thumbs_up_4",
+  "kind": "gesture",
+  "file": "images/gesture_thumbs_up_4.png",
+  "gesture": "thumbs_up",
+  "attrs": {
+   "skin": 4,
+   "hand": "right",
+   "tilt": -8.6,
+   "scale": 0.93,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_thumbs_up_5",
+  "kind": "gesture",
+  "file": "images/gesture_thumbs_up_5.png",
+  "gesture": "thumbs_up",
+  "attrs": {
+   "skin": 5,
+   "hand": "right",
+   "tilt": 5.9,
+   "scale": 0.99,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "gesture_thumbs_down_0",
+  "kind": "gesture",
+  "file": "images/gesture_thumbs_down_0.png",
+  "gesture": "thumbs_down",
+  "attrs": {
+   "skin": 0,
+   "hand": "right",
+   "tilt": -13.2,
+   "scale": 0.88,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_thumbs_down_1",
+  "kind": "gesture",
+  "file": "images/gesture_thumbs_down_1.png",
+  "gesture": "thumbs_down",
+  "attrs": {
+   "skin": 1,
+   "hand": "right",
+   "tilt": 2.2,
+   "scale": 0.87,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_thumbs_down_2",
+  "kind": "gesture",
+  "file": "images/gesture_thumbs_down_2.png",
+  "gesture": "thumbs_down",
+  "attrs": {
+   "skin": 2,
+   "hand": "right",
+   "tilt": -11.3,
+   "scale": 0.9,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "gesture_thumbs_down_3",
+  "kind": "gesture",
+  "file": "images/gesture_thumbs_down_3.png",
+  "gesture": "thumbs_down",
+  "attrs": {
+   "skin": 3,
+   "hand": "right",
+   "tilt": 12.1,
+   "scale": 0.95,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "gesture_thumbs_down_4",
+  "kind": "gesture",
+  "file": "images/gesture_thumbs_down_4.png",
+  "gesture": "thumbs_down",
+  "attrs": {
+   "skin": 4,
+   "hand": "right",
+   "tilt": 13.1,
+   "scale": 0.92,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "gesture_thumbs_down_5",
+  "kind": "gesture",
+  "file": "images/gesture_thumbs_down_5.png",
+  "gesture": "thumbs_down",
+  "attrs": {
+   "skin": 5,
+   "hand": "right",
+   "tilt": -11.4,
+   "scale": 0.91,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "face_happy_0",
+  "kind": "face",
+  "file": "images/face_happy_0.png",
+  "expression": "happy",
+  "attrs": {
+   "skin": 0,
+   "glasses": false,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "face_happy_1",
+  "kind": "face",
+  "file": "images/face_happy_1.png",
+  "expression": "happy",
+  "attrs": {
+   "skin": 1,
+   "glasses": false,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "face_happy_2",
+  "kind": "face",
+  "file": "images/face_happy_2.png",
+  "expression": "happy",
+  "attrs": {
+   "skin": 2,
+   "glasses": true,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "face_happy_3",
+  "kind": "face",
+  "file": "images/face_happy_3.png",
+  "expression": "happy",
+  "attrs": {
+   "skin": 3,
+   "glasses": true,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_happy_4",
+  "kind": "face",
+  "file": "images/face_happy_4.png",
+  "expression": "happy",
+  "attrs": {
+   "skin": 4,
+   "glasses": true,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_happy_5",
+  "kind": "face",
+  "file": "images/face_happy_5.png",
+  "expression": "happy",
+  "attrs": {
+   "skin": 5,
+   "glasses": false,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "face_sad_0",
+  "kind": "face",
+  "file": "images/face_sad_0.png",
+  "expression": "sad",
+  "attrs": {
+   "skin": 0,
+   "glasses": false,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "face_sad_1",
+  "kind": "face",
+  "file": "images/face_sad_1.png",
+  "expression": "sad",
+  "attrs": {
+   "skin": 1,
+   "glasses": true,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_sad_2",
+  "kind": "face",
+  "file": "images/face_sad_2.png",
+  "expression": "sad",
+  "attrs": {
+   "skin": 2,
+   "glasses": false,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "face_sad_3",
+  "kind": "face",
+  "file": "images/face_sad_3.png",
+  "expression": "sad",
+  "attrs": {
+   "skin": 3,
+   "glasses": false,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "face_sad_4",
+  "kind": "face",
+  "file": "images/face_sad_4.png",
+  "expression": "sad",
+  "attrs": {
+   "skin": 4,
+   "glasses": false,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "face_sad_5",
+  "kind": "face",
+  "file": "images/face_sad_5.png",
+  "expression": "sad",
+  "attrs": {
+   "skin": 5,
+   "glasses": false,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_angry_0",
+  "kind": "face",
+  "file": "images/face_angry_0.png",
+  "expression": "angry",
+  "attrs": {
+   "skin": 0,
+   "glasses": false,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_angry_1",
+  "kind": "face",
+  "file": "images/face_angry_1.png",
+  "expression": "angry",
+  "attrs": {
+   "skin": 1,
+   "glasses": false,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_angry_2",
+  "kind": "face",
+  "file": "images/face_angry_2.png",
+  "expression": "angry",
+  "attrs": {
+   "skin": 2,
+   "glasses": false,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_angry_3",
+  "kind": "face",
+  "file": "images/face_angry_3.png",
+  "expression": "angry",
+  "attrs": {
+   "skin": 3,
+   "glasses": false,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "face_angry_4",
+  "kind": "face",
+  "file": "images/face_angry_4.png",
+  "expression": "angry",
+  "attrs": {
+   "skin": 4,
+   "glasses": false,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_angry_5",
+  "kind": "face",
+  "file": "images/face_angry_5.png",
+  "expression": "angry",
+  "attrs": {
+   "skin": 5,
+   "glasses": false,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "face_surprised_0",
+  "kind": "face",
+  "file": "images/face_surprised_0.png",
+  "expression": "surprised",
+  "attrs": {
+   "skin": 0,
+   "glasses": false,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "face_surprised_1",
+  "kind": "face",
+  "file": "images/face_surprised_1.png",
+  "expression": "surprised",
+  "attrs": {
+   "skin": 1,
+   "glasses": false,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "face_surprised_2",
+  "kind": "face",
+  "file": "images/face_surprised_2.png",
+  "expression": "surprised",
+  "attrs": {
+   "skin": 2,
+   "glasses": false,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "face_surprised_3",
+  "kind": "face",
+  "file": "images/face_surprised_3.png",
+  "expression": "surprised",
+  "attrs": {
+   "skin": 3,
+   "glasses": true,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_surprised_4",
+  "kind": "face",
+  "file": "images/face_surprised_4.png",
+  "expression": "surprised",
+  "attrs": {
+   "skin": 4,
+   "glasses": false,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "face_surprised_5",
+  "kind": "face",
+  "file": "images/face_surprised_5.png",
+  "expression": "surprised",
+  "attrs": {
+   "skin": 5,
+   "glasses": false,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "face_neutral_0",
+  "kind": "face",
+  "file": "images/face_neutral_0.png",
+  "expression": "neutral",
+  "attrs": {
+   "skin": 0,
+   "glasses": true,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_neutral_1",
+  "kind": "face",
+  "file": "images/face_neutral_1.png",
+  "expression": "neutral",
+  "attrs": {
+   "skin": 1,
+   "glasses": false,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_neutral_2",
+  "kind": "face",
+  "file": "images/face_neutral_2.png",
+  "expression": "neutral",
+  "attrs": {
+   "skin": 2,
+   "glasses": true,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "face_neutral_3",
+  "kind": "face",
+  "file": "images/face_neutral_3.png",
+  "expression": "neutral",
+  "attrs": {
+   "skin": 3,
+   "glasses": true,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_neutral_4",
+  "kind": "face",
+  "file": "images/face_neutral_4.png",
+  "expression": "neutral",
+  "attrs": {
+   "skin": 4,
+   "glasses": true,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "face_neutral_5",
+  "kind": "face",
+  "file": "images/face_neutral_5.png",
+  "expression": "neutral",
+  "attrs": {
+   "skin": 5,
+   "glasses": true,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_confused_0",
+  "kind": "face",
+  "file": "images/face_confused_0.png",
+  "expression": "confused",
+  "attrs": {
+   "skin": 0,
+   "glasses": true,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "face_confused_1",
+  "kind": "face",
+  "file": "images/face_confused_1.png",
+  "expression": "confused",
+  "attrs": {
+   "skin": 1,
+   "glasses": true,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "face_confused_2",
+  "kind": "face",
+  "file": "images/face_confused_2.png",
+  "expression": "confused",
+  "attrs": {
+   "skin": 2,
+   "glasses": false,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_confused_3",
+  "kind": "face",
+  "file": "images/face_confused_3.png",
+  "expression": "confused",
+  "attrs": {
+   "skin": 3,
+   "glasses": false,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "face_confused_4",
+  "kind": "face",
+  "file": "images/face_confused_4.png",
+  "expression": "confused",
+  "attrs": {
+   "skin": 4,
+   "glasses": false,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "face_confused_5",
+  "kind": "face",
+  "file": "images/face_confused_5.png",
+  "expression": "confused",
+  "attrs": {
+   "skin": 5,
+   "glasses": true,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "avatar_00",
+  "kind": "avatar",
+  "file": "images/avatar_00.png",
+  "gesture": "fist",
+  "expression": "happy",
+  "attrs": {
+   "skin": 1,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "avatar_01",
+  "kind": "avatar",
+  "file": "images/avatar_01.png",
+  "gesture": "open_palm",
+  "expression": "confused",
+  "attrs": {
+   "skin": 2,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "avatar_02",
+  "kind": "avatar",
+  "file": "images/avatar_02.png",
+  "gesture": "point",
+  "expression": "neutral",
+  "attrs": {
+   "skin": 3,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "avatar_03",
+  "kind": "avatar",
+  "file": "images/avatar_03.png",
+  "gesture": "victory",
+  "expression": "surprised",
+  "attrs": {
+   "skin": 1,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "avatar_04",
+  "kind": "avatar",
+  "file": "images/avatar_04.png",
+  "gesture": "rock",
+  "expression": "angry",
+  "attrs": {
+   "skin": 4,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "avatar_05",
+  "kind": "avatar",
+  "file": "images/avatar_05.png",
+  "gesture": "finger_gun",
+  "expression": "sad",
+  "attrs": {
+   "skin": 3,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "avatar_06",
+  "kind": "avatar",
+  "file": "images/avatar_06.png",
+  "gesture": "thumbs_up",
+  "expression": "happy",
+  "attrs": {
+   "skin": 1,
+   "background": "plain"
+  }
+ },
+ {
+  "image_id": "avatar_07",
+  "kind": "avatar",
+  "file": "images/avatar_07.png",
+  "gesture": "thumbs_down",
+  "expression": "confused",
+  "attrs": {
+   "skin": 4,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "avatar_08",
+  "kind": "avatar",
+  "file": "images/avatar_08.png",
+  "gesture": "fist",
+  "expression": "neutral",
+  "attrs": {
+   "skin": 5,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "avatar_09",
+  "kind": "avatar",
+  "file": "images/avatar_09.png",
+  "gesture": "open_palm",
+  "expression": "surprised",
+  "attrs": {
+   "skin": 2,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "avatar_10",
+  "kind": "avatar",
+  "file": "images/avatar_10.png",
+  "gesture": "point",
+  "expression": "angry",
+  "attrs": {
+   "skin": 0,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "avatar_11",
+  "kind": "avatar",
+  "file": "images/avatar_11.png",
+  "gesture": "victory",
+  "expression": "sad",
+  "attrs": {
+   "skin": 1,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "avatar_12",
+  "kind": "avatar",
+  "file": "images/avatar_12.png",
+  "gesture": "rock",
+  "expression": "happy",
+  "attrs": {
+   "skin": 3,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "avatar_13",
+  "kind": "avatar",
+  "file": "images/avatar_13.png",
+  "gesture": "finger_gun",
+  "expression": "confused",
+  "attrs": {
+   "skin": 4,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "avatar_14",
+  "kind": "avatar",
+  "file": "images/avatar_14.png",
+  "gesture": "thumbs_up",
+  "expression": "neutral",
+  "attrs": {
+   "skin": 0,
+   "background": "floor"
+  }
+ },
+ {
+  "image_id": "avatar_15",
+  "kind": "avatar",
+  "file": "images/avatar_15.png",
+  "gesture": "thumbs_down",
+  "expression": "surprised",
+  "attrs": {
+   "skin": 3,
+   "background": "stripes"
+  }
+ },
+ {
+  "image_id": "scene_outdoor_00",
+  "kind": "scene",
+  "file": "images/scene_outdoor_00.png",
+  "scene": "outdoor",
+  "objects": {
+   "sun": 1,
+   "bird": 1,
+   "house": 1,
+   "car": 1,
+   "flower": 5
+  },
+  "count_object": "flower",
+  "count": 5,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_indoor_01",
+  "kind": "scene",
+  "file": "images/scene_indoor_01.png",
+  "scene": "indoor",
+  "objects": {
+   "table": 1,
+   "apple": 1,
+   "ball": 3,
+   "lamp": 1,
+   "chair": 1
+  },
+  "count_object": "ball",
+  "count": 3,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_outdoor_02",
+  "kind": "scene",
+  "file": "images/scene_outdoor_02.png",
+  "scene": "outdoor",
+  "objects": {
+   "sun": 1,
+   "umbrella": 1,
+   "flower": 1,
+   "sign": 1,
+   "tree": 4
+  },
+  "count_object": "tree",
+  "count": 4,
+  "sign_text": "کتابیں",
+  "sign_lang": "ur"
+ },
+ {
+  "image_id": "scene_indoor_03",
+  "kind": "scene",
+  "file": "images/scene_indoor_03.png",
+  "scene": "indoor",
+  "objects": {
+   "window": 1,
+   "clock": 1,
+   "table": 1,
+   "apple": 2,
+   "book": 1,
+   "lamp": 1
+  },
+  "count_object": "apple",
+  "count": 2,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_outdoor_04",
+  "kind": "scene",
+  "file": "images/scene_outdoor_04.png",
+  "scene": "outdoor",
+  "objects": {
+   "sun": 1,
+   "cloud": 1,
+   "bird": 5,
+   "umbrella": 1,
+   "car": 1,
+   "sign": 1
+  },
+  "count_object": "bird",
+  "count": 5,
+  "sign_text": "بس اسٹاپ",
+  "sign_lang": "ur"
+ },
+ {
+  "image_id": "scene_indoor_05",
+  "kind": "scene",
+  "file": "images/scene_indoor_05.png",
+  "scene": "indoor",
+  "objects": {
+   "table": 1,
+   "cup": 1,
+   "apple": 1,
+   "ball": 3,
+   "chair": 1
+  },
+  "count_object": "ball",
+  "count": 3,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_outdoor_06",
+  "kind": "scene",
+  "file": "images/scene_outdoor_06.png",
+  "scene": "outdoor",
+  "objects": {
+   "sun": 1,
+   "cloud": 2,
+   "car": 1,
+   "flower": 1,
+   "house": 1
+  },
+  "count_object": "cloud",
+  "count": 2,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_indoor_07",
+  "kind": "scene",
+  "file": "images/scene_indoor_07.png",
+  "scene": "indoor",
+  "objects": {
+   "clock": 1,
+   "sign": 1,
+   "table": 1,
+   "book": 3,
+   "apple": 1,
+   "lamp": 1
+  },
+  "count_object": "book",
+  "count": 3,
+  "sign_text": "دواخانہ",
+  "sign_lang": "ur"
+ },
+ {
+  "image_id": "scene_outdoor_08",
+  "kind": "scene",
+  "file": "images/scene_outdoor_08.png",
+  "scene": "outdoor",
+  "objects": {
+   "bird": 1,
+   "cloud": 1,
+   "umbrella": 1,
+   "ball": 1,
+   "sign": 1,
+   "flower": 5
+  },
+  "count_object": "flower",
+  "count": 5,
+  "sign_text": "EXIT",
+  "sign_lang": "en"
+ },
+ {
+  "image_id": "scene_indoor_09",
+  "kind": "scene",
+  "file": "images/scene_indoor_09.png",
+  "scene": "indoor",
+  "objects": {
+   "window": 1,
+   "sign": 1,
+   "table": 1,
+   "book": 1,
+   "apple": 1,
+   "ball": 4,
+   "lamp": 1
+  },
+  "count_object": "ball",
+  "count": 4,
+  "sign_text": "بس اسٹاپ",
+  "sign_lang": "ur"
+ },
+ {
+  "image_id": "scene_outdoor_10",
+  "kind": "scene",
+  "file": "images/scene_outdoor_10.png",
+  "scene": "outdoor",
+  "objects": {
+   "sun": 1,
+   "cloud": 4,
+   "umbrella": 1,
+   "ball": 1,
+   "tree": 1
+  },
+  "count_object": "cloud",
+  "count": 4,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_indoor_11",
+  "kind": "scene",
+  "file": "images/scene_indoor_11.png",
+  "scene": "indoor",
+  "objects": {
+   "window": 1,
+   "sign": 1,
+   "table": 1,
+   "flower": 1,
+   "ball": 4,
+   "lamp": 1
+  },
+  "count_object": "ball",
+  "count": 4,
+  "sign_text": "HOTEL",
+  "sign_lang": "en"
+ },
+ {
+  "image_id": "scene_outdoor_12",
+  "kind": "scene",
+  "file": "images/scene_outdoor_12.png",
+  "scene": "outdoor",
+  "objects": {
+   "sun": 1,
+   "bird": 3,
+   "tree": 1,
+   "flower": 1
+  },
+  "count_object": "bird",
+  "count": 3,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_indoor_13",
+  "kind": "scene",
+  "file": "images/scene_indoor_13.png",
+  "scene": "indoor",
+  "objects": {
+   "clock": 1,
+   "sign": 1,
+   "table": 1,
+   "ball": 5
+  },
+  "count_object": "ball",
+  "count": 5,
+  "sign_text": "خوش آمدید",
+  "sign_lang": "ur"
+ },
+ {
+  "image_id": "scene_outdoor_14",
+  "kind": "scene",
+  "file": "images/scene_outdoor_14.png",
+  "scene": "outdoor",
+  "objects": {
+   "cloud": 1,
+   "bird": 1,
+   "house": 1,
+   "flower": 1,
+   "ball": 2
+  },
+  "count_object": "ball",
+  "count": 2,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_indoor_15",
+  "kind": "scene",
+  "file": "images/scene_indoor_15.png",
+  "scene": "indoor",
+  "objects": {
+   "table": 1,
+   "flower": 4,
+   "ball": 1,
+   "chair": 1
+  },
+  "count_object": "flower",
+  "count": 4,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_outdoor_16",
+  "kind": "scene",
+  "file": "images/scene_outdoor_16.png",
+  "scene": "outdoor",
+  "objects": {
+   "bird": 1,
+   "cloud": 1,
+   "flower": 1,
+   "car": 1,
+   "sign": 1,
+   "tree": 3
+  },
+  "count_object": "tree",
+  "count": 3,
+  "sign_text": "TEA",
+  "sign_lang": "en"
+ },
+ {
+  "image_id": "scene_indoor_17",
+  "kind": "scene",
+  "file": "images/scene_indoor_17.png",
+  "scene": "indoor",
+  "objects": {
+   "window": 1,
+   "table": 1,
+   "cup": 5,
+   "apple": 1,
+   "ball": 1
+  },
+  "count_object": "cup",
+  "count": 5,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_outdoor_18",
+  "kind": "scene",
+  "file": "images/scene_outdoor_18.png",
+  "scene": "outdoor",
+  "objects": {
+   "sun": 1,
+   "umbrella": 1,
+   "car": 1,
+   "house": 1,
+   "tree": 2
+  },
+  "count_object": "tree",
+  "count": 2,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_indoor_19",
+  "kind": "scene",
+  "file": "images/scene_indoor_19.png",
+  "scene": "indoor",
+  "objects": {
+   "table": 1,
+   "cup": 3,
+   "flower": 1,
+   "apple": 1,
+   "lamp": 1,
+   "chair": 1
+  },
+  "count_object": "cup",
+  "count": 3,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_outdoor_20",
+  "kind": "scene",
+  "file": "images/scene_outdoor_20.png",
+  "scene": "outdoor",
+  "objects": {
+   "bird": 1,
+   "cloud": 2,
+   "ball": 1,
+   "flower": 1,
+   "car": 1,
+   "sign": 1
+  },
+  "count_object": "cloud",
+  "count": 2,
+  "sign_text": "TEA",
+  "sign_lang": "en"
+ },
+ {
+  "image_id": "scene_indoor_21",
+  "kind": "scene",
+  "file": "images/scene_indoor_21.png",
+  "scene": "indoor",
+  "objects": {
+   "window": 1,
+   "clock": 1,
+   "sign": 1,
+   "table": 1,
+   "cup": 2,
+   "flower": 1
+  },
+  "count_object": "cup",
+  "count": 2,
+  "sign_text": "کھلا ہے",
+  "sign_lang": "ur"
+ },
+ {
+  "image_id": "scene_outdoor_22",
+  "kind": "scene",
+  "file": "images/scene_outdoor_22.png",
+  "scene": "outdoor",
+  "objects": {
+   "sun": 1,
+   "umbrella": 1,
+   "tree": 2
+  },
+  "count_object": "tree",
+  "count": 2,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_indoor_23",
+  "kind": "scene",
+  "file": "images/scene_indoor_23.png",
+  "scene": "indoor",
+  "objects": {
+   "sign": 1,
+   "table": 1,
+   "book": 5,
+   "apple": 1,
+   "lamp": 1,
+   "chair": 1
+  },
+  "count_object": "book",
+  "count": 5,
+  "sign_text": "BAKERY",
+  "sign_lang": "en"
+ },
+ {
+  "image_id": "scene_outdoor_24",
+  "kind": "scene",
+  "file": "images/scene_outdoor_24.png",
+  "scene": "outdoor",
+  "objects": {
+   "sun": 1,
+   "bird": 1,
+   "cloud": 1,
+   "sign": 1,
+   "tree": 2
+  },
+  "count_object": "tree",
+  "count": 2,
+  "sign_text": "BAKERY",
+  "sign_lang": "en"
+ },
+ {
+  "image_id": "scene_indoor_25",
+  "kind": "scene",
+  "file": "images/scene_indoor_25.png",
+  "scene": "indoor",
+  "objects": {
+   "table": 1,
+   "flower": 3,
+   "book": 1,
+   "ball": 1,
+   "lamp": 1
+  },
+  "count_object": "flower",
+  "count": 3,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_outdoor_26",
+  "kind": "scene",
+  "file": "images/scene_outdoor_26.png",
+  "scene": "outdoor",
+  "objects": {
+   "sun": 1,
+   "cloud": 1,
+   "bird": 1,
+   "umbrella": 1,
+   "flower": 2
+  },
+  "count_object": "flower",
+  "count": 2,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_indoor_27",
+  "kind": "scene",
+  "file": "images/scene_indoor_27.png",
+  "scene": "indoor",
+  "objects": {
+   "table": 1,
+   "book": 1,
+   "cup": 1,
+   "flower": 1,
+   "ball": 2,
+   "chair": 1
+  },
+  "count_object": "ball",
+  "count": 2,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_outdoor_28",
+  "kind": "scene",
+  "file": "images/scene_outdoor_28.png",
+  "scene": "outdoor",
+  "objects": {
+   "sun": 1,
+   "cloud": 1,
+   "tree": 1,
+   "sign": 1,
+   "ball": 3
+  },
+  "count_object": "ball",
+  "count": 3,
+  "sign_text": "BAKERY",
+  "sign_lang": "en"
+ },
+ {
+  "image_id": "scene_indoor_29",
+  "kind": "scene",
+  "file": "images/scene_indoor_29.png",
+  "scene": "indoor",
+  "objects": {
+   "window": 1,
+   "sign": 1,
+   "table": 1,
+   "apple": 1,
+   "cup": 1,
+   "ball": 3,
+   "chair": 1
+  },
+  "count_object": "ball",
+  "count": 3,
+  "sign_text": "BUS STOP",
+  "sign_lang": "en"
+ },
+ {
+  "image_id": "scene_outdoor_30",
+  "kind": "scene",
+  "file": "images/scene_outdoor_30.png",
+  "scene": "outdoor",
+  "objects": {
+   "umbrella": 1,
+   "flower": 1,
+   "ball": 1,
+   "sign": 1,
+   "tree": 3
+  },
+  "count_object": "tree",
+  "count": 3,
+  "sign_text": "کتابیں",
+  "sign_lang": "ur"
+ },
+ {
+  "image_id": "scene_indoor_31",
+  "kind": "scene",
+  "file": "images/scene_indoor_31.png",
+  "scene": "indoor",
+  "objects": {
+   "clock": 1,
+   "table": 1,
+   "cup": 2,
+   "flower": 1
+  },
+  "count_object": "cup",
+  "count": 2,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_outdoor_32",
+  "kind": "scene",
+  "file": "images/scene_outdoor_32.png",
+  "scene": "outdoor",
+  "objects": {
+   "cloud": 1,
+   "car": 1,
+   "house": 1,
+   "flower": 1,
+   "ball": 5
+  },
+  "count_object": "ball",
+  "count": 5,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_indoor_33",
+  "kind": "scene",
+  "file": "images/scene_indoor_33.png",
+  "scene": "indoor",
+  "objects": {
+   "clock": 1,
+   "sign": 1,
+   "table": 1,
+   "cup": 1,
+   "book": 1,
+   "apple": 1,
+   "ball": 4
+  },
+  "count_object": "ball",
+  "count": 4,
+  "sign_text": "اسکول",
+  "sign_lang": "ur"
+ },
+ {
+  "image_id": "scene_outdoor_34",
+  "kind": "scene",
+  "file": "images/scene_outdoor_34.png",
+  "scene": "outdoor",
+  "objects": {
+   "bird": 1,
+   "cloud": 4,
+   "tree": 1,
+   "house": 1,
+   "umbrella": 1
+  },
+  "count_object": "cloud",
+  "count": 4,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_indoor_35",
+  "kind": "scene",
+  "file": "images/scene_indoor_35.png",
+  "scene": "indoor",
+  "objects": {
+   "window": 1,
+   "sign": 1,
+   "table": 1,
+   "apple": 1,
+   "book": 1,
+   "ball": 3
+  },
+  "count_object": "ball",
+  "count": 3,
+  "sign_text": "اسکول",
+  "sign_lang": "ur"
+ },
+ {
+  "image_id": "scene_outdoor_36",
+  "kind": "scene",
+  "file": "images/scene_outdoor_36.png",
+  "scene": "outdoor",
+  "objects": {
+   "bird": 1,
+   "car": 1,
+   "house": 1,
+   "ball": 1,
+   "tree": 3
+  },
+  "count_object": "tree",
+  "count": 3,
+  "sign_text": null,
+  "sign_lang": null
+ },
+ {
+  "image_id": "scene_indoor_37",
+  "kind": "scene",
+  "file": "images/scene_indoor_37.png",
+  "scene": "indoor",
+  "objects": {
+   "clock": 1,
+   "sign": 1,
+   "table": 1,
+   "book": 4,
+   "apple": 1,
+   "chair": 1
+  },
+  "count_object": "book",
+  "count": 4,
+  "sign_text": "اسکول",
+  "sign_lang": "ur"
+ },
+ {
+  "image_id": "scene_outdoor_38",
+  "kind": "scene",
+  "file": "images/scene_outdoor_38.png",
+  "scene": "outdoor",
+  "objects": {
+   "bird": 4,
+   "car": 1,
+   "house": 1,
+   "flower": 1,
+   "umbrella": 1,
+   "sign": 1
+  },
+  "count_object": "bird",
+  "count": 4,
+  "sign_text": "دواخانہ",
+  "sign_lang": "ur"
+ },
+ {
+  "image_id": "scene_indoor_39",
+  "kind": "scene",
+  "file": "images/scene_indoor_39.png",
+  "scene": "indoor",
+  "objects": {
+   "window": 1,
+   "table": 1,
+   "flower": 3,
+   "book": 1,
+   "ball": 1
+  },
+  "count_object": "flower",
+  "count": 3,
+  "sign_text": null,
+  "sign_lang": null
+ }
+]
